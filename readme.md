@@ -25,3 +25,4 @@ Actividad Alta: TMB ×1.725
 Resultado: Muestra el valor de la TMB (kcal/día) y el Gasto Energético Total (GET) (kcal/día), ambos formateados claramente.
 
 # Mi foto:
+![Mi Foto](f1.jpg)
