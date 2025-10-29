@@ -1,4 +1,4 @@
-from flask import Flask,render_template,request
+from flask import Flask, render_template, request
 
 app = Flask(__name__)
 
@@ -15,11 +15,10 @@ def calcular():
 
     if genero == 'hombre':
         tmb = 10 * peso + 6.25 * altura - 5 * edad + 5
-    else:
+    else: 
         tmb = 10 * peso + 6.25 * altura - 5 * edad - 161
 
     return render_template('Resultado.html', tmb=round(tmb, 2))
-
 
 if __name__ == '__main__':
     app.run(debug=True)
